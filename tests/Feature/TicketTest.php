@@ -45,6 +45,7 @@ class TicketTest extends TestCase
         $this->actingAs(User::factory()->create())
             ->get('/tickets?page=2')
             ->assertOk()
+            ->assertSee('Page 2 of 2')
             ->assertViewHas('tickets', fn ($tickets) => $tickets->count() === 1);
     }
 

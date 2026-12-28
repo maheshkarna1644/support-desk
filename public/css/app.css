@@ -24,4 +24,4 @@ button.link { margin: 0; padding: 0; background: none; text-decoration: underlin
 .error { color: #b91c1c; margin: 4px 0 0; }
 .message { background: #dcfce7; color: #14532d; padding: 10px 14px; border-radius: 6px; }
 .description { white-space: pre-wrap; overflow-wrap: anywhere; }
-.pagination { display: flex; gap: 16px; list-style: none; padding: 0; }
+.pagination { display: flex; gap: 16px; padding: 16px 0; }

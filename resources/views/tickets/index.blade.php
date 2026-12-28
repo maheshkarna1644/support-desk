@@ -30,5 +30,15 @@
         </table>
     </div>
 
-    {{ $tickets->links('pagination::simple-default') }}
+    @if ($tickets->hasPages())
+        <nav class="pagination" aria-label="Ticket pages">
+            @if ($tickets->previousPageUrl())
+                <a href="{{ $tickets->previousPageUrl() }}">Previous</a>
+            @endif
+            <span>Page {{ $tickets->currentPage() }} of {{ $tickets->lastPage() }}</span>
+            @if ($tickets->nextPageUrl())
+                <a href="{{ $tickets->nextPageUrl() }}">Next</a>
+            @endif
+        </nav>
+    @endif
 @endsection
